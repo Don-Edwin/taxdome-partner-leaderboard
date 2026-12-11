@@ -1,112 +1,42 @@
 [
   {
     "name": "Yehuda Tenenbaum",
-    "email": "yehuda@y10tax.com",
-    "firm": "",
-    "contribPts": 80,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 80,
-    "level": "Legend"
+    "totalPts": 80
   },
   {
     "name": "Gustavo Blanco",
-    "email": "gustavoblanco@calderonblancocpa.com",
-    "firm": "",
-    "contribPts": 76,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 76,
-    "level": "Legend"
+    "totalPts": 76
   },
   {
     "name": "Taina Lopes Costa",
-    "email": "taina.costa@bizagile.us",
-    "firm": "",
-    "contribPts": 42,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 42,
-    "level": "Trailblazer"
+    "totalPts": 42
   },
   {
     "name": "Kelly Rohrs",
-    "email": "kelly@krohrscpa.com",
-    "firm": "",
-    "contribPts": 1,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 1,
-    "level": "Advocate"
+    "totalPts": 1
   },
   {
     "name": "Ryan Elblein",
-    "email": "Ryan.Elblein@Gmail.com",
-    "firm": "",
-    "contribPts": 1,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 1,
-    "level": "Advocate"
+    "totalPts": 1
   },
   {
     "name": "Michael Liddicoat",
-    "email": "michael@dissectingthedeal.com",
-    "firm": "",
-    "contribPts": 7,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 7,
-    "level": "Advocate"
+    "totalPts": 7
   },
   {
     "name": "Trudy Langston",
-    "email": "trudy@savvytaxchick.com",
-    "firm": "",
-    "contribPts": 61,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 61,
-    "level": "Visionary"
+    "totalPts": 61
   },
   {
     "name": "Tony Proctor",
-    "email": "tony@proctortaxprep.com",
-    "firm": "",
-    "contribPts": 6,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 6,
-    "level": "Advocate"
+    "totalPts": 6
   },
   {
     "name": "Olga Hurtado",
-    "email": "olga.hurtado@neatbooksllc.com",
-    "firm": "",
-    "contribPts": 29,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 29,
-    "level": "Champion"
+    "totalPts": 29
   },
   {
     "name": "Lindsey Bullaro",
-    "email": "lbullarotax@gmail.com",
-    "firm": "",
-    "contribPts": 23,
-    "referrals": 0,
-    "boosterPts": 0,
-    "specialPts": 0,
-    "totalPts": 23,
-    "level": "Champion"
+    "totalPts": 23
   }
 ]
